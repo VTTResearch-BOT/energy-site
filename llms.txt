@@ -1,0 +1,75 @@
+# Viscous Time Energy by Viscous Time Technologies
+
+> Software for battery owners, operators, solar developers and lenders: when to charge, sell or wait, checked every 15 minutes. 6.9% more income than a daily plan in Texas, 2025.
+
+## Who it is for
+
+- Battery owners and asset managers, operators and traders, solar owners and developers, lenders, investors and advisers.
+- Advisory software: it does not trade, control a battery or need access to client systems.
+- Executive summary: https://energy.vtt-tech.com/assets/Viscous_Time_Energy_Executive_Summary.pdf
+
+## Results
+
+- Texas, 100 MW two-hour battery, real-time prices, average of five trading hubs: 16.1% more energy income than an optimised daily plan in 2024, 6.9% more in 2025 and 9.3% more in 2026 (to 26 December). Settings were calibrated on the year before, without retuning.
+- Eight Texas load zones: ahead of the daily plan in 24 of 24 tests over the same three years.
+- Germany, day-ahead auction planned on forecasts: 88% of the theoretical limit in 2025. Northern Italy: 75%.
+- German solar site in 2025, 100 MW solar with a 50 MW two-hour battery charged only from solar: income per MWh of solar rose from EUR 49.4 to EUR 65.4, before battery cost.
+
+## Questions and answers
+
+### What does Viscous Time Energy do?
+
+It works out a schedule for a grid battery: when to charge, when to sell and when to wait. It plans the day ahead, then checks the plan every 15 minutes as new prices are published.
+
+### Who is it for?
+
+Companies that own, run, build or finance grid batteries: owners and asset managers, operators and traders, solar developers, and lenders, investors and their advisers. It is not made for home batteries.
+
+### Why do we need it if we already have an optimiser?
+
+As an independent check. You can run the same battery at the same prices and see, day by day, where the two schedules differ and why. It also helps when you compare offers from several optimisers.
+
+### How much could it add?
+
+In our tests on a 100 MW, two-hour battery in Texas, the extra income averaged $561,000 in 2024, $169,000 in 2025 and $133,000 in 2026, compared with a daily plan. It differs by location, battery and year. The look-up above shows each one.
+
+### What is the daily plan you compare with?
+
+The best schedule for each day, worked out from the published day-ahead prices for the same battery, then followed without changes. It is our own benchmark, not another company's product.
+
+### Does the engine earn more every day?
+
+No. On some days the plan earns more, and in a volatile year a small number of days can bring much of the gain. That is why we show full years. In our Texas tests, the largest loss in a single day came on 26 January 2026, when prices moved sharply.
+
+### Which battery sizes were tested?
+
+The main results are for 100 MW with two hours of storage. The look-up also covers one, four and eight hours. For one-hour batteries, the daily plan did as well or better at some Texas locations in 2025 and 2026.
+
+### Does the engine know future prices?
+
+No. Live decisions use only prices already published, and day-ahead schedules are planned on past days. We test this by changing all later prices and confirming that earlier decisions stay the same.
+
+### Which markets are covered?
+
+Texas (ERCOT) with day-ahead and real-time prices, and day-ahead prices in Germany, Luxembourg and Northern Italy. Tell us in your request if you need another market.
+
+### Is frequency response or other grid service income included?
+
+Not today. The figures cover energy trading only. Batteries that also sell grid services earn that income separately.
+
+### Can it run our battery directly?
+
+The engine provides the schedule and the reason for each action. Your team or your control system decides whether to follow it. The trial works on past prices. A daily live schedule, or a connection to your systems, can be discussed for a pilot.
+
+### What data do you need from us?
+
+Your battery's power and storage and its market. The trial already holds public prices for 15 markets. You can also send a file with your own site's prices, which is deleted as soon as the review has finished.
+
+### What does it cost?
+
+The 14-day trial is free. For a pilot or a licence, write to info.energy@vtt-tech.com with your site and we will send you the options.
+
+## Contact
+
+- info.energy@vtt-tech.com
+- https://energy.vtt-tech.com/
